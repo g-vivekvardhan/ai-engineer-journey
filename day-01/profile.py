@@ -1,0 +1,5 @@
+name = input("Enter the name : ")
+age = int(input("Enter your age: "))
+education = input("Enter their qualification")
+goal = input("Next Target : ")
+print(f"My name is {name} and my age is {age}. I Studied {education} and I want to become {goal}")
